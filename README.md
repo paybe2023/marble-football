@@ -18,6 +18,18 @@ Built with **Phaser 3** and **Vite**, with no paid APIs and no backend required 
   - An optional local conversion server (ffmpeg) for native MP4 conversion during development
 - **Fully static production build** — deploy `dist/` anywhere; no Node server, localhost process or conversion backend required in production
 
+## Used in production
+
+Marble Football powers the marble football videos on the [Arshia YouTube channel](https://m.youtube.com/@arshia.channel) (@arshia.channel). Its 5 tournament videos earned **7,329 views — about 98% of the channel's 7,478 total views** (as of 6 December 2026):
+
+- FIFA World Cup Marble Football | 8-Team Tournament — 2,045 views
+- 1962 World Cup Replayed with Marbles — 2,005 views
+- 1966 World Cup Replayed with Marbles — 1,251 views
+- 1950 FIFA World Cup Marble Football Tournament — 1,164 views
+- 1954 World Cup Replayed with Marbles — 864 views
+
+For comparison, the channel's non-marble videos earned only 12–65 views each.
+
 ## Tech stack
 
 | Part | Technology |
