@@ -6,6 +6,8 @@ Built with **Phaser 3** and **Vite**, with no paid APIs and no backend required 
 
 ![Stack](https://img.shields.io/badge/Phaser-3.90-blue) ![Vite](https://img.shields.io/badge/Vite-7-purple) ![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-yellow)
 
+**▶ [Play the live demo](https://marblle-footbal.pages.dev/)** — the full tournament generator running in your browser, no install needed.
+
 ## Features
 
 - **Tournament generator** — create tournaments from built-in presets or custom setups, with group stages, brackets and stage labels
@@ -86,6 +88,8 @@ Match behaviour is driven by a single frozen config in `src/config.js` — tourn
 ```
 
 ## Deployment
+
+**Live demo:** [marblle-footbal.pages.dev](https://marblle-footbal.pages.dev/) — deployed on Cloudflare Pages.
 
 Run `pnpm build` and publish the generated `dist/` directory:
 
